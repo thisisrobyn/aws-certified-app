@@ -1,5 +1,6 @@
 import React from 'react';
-import { Github, ExternalLink, Heart } from 'lucide-react';
+import { ExternalLink, Heart } from 'lucide-react';
+import { Github } from './GithubIcon';
 
 const Footer = ({ onTabChange }) => {
   const currentYear = new Date().getFullYear();
